@@ -1,2 +1,1 @@
-#my project
-learning Git
+# my projects
